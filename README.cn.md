@@ -31,40 +31,38 @@ x install Seelen-UI
 
 ## 发布
 
-- **最新版本**: `nightly` (2026-11-16)
-- **最近提交**: 2026-11-29
-- **Release 含资产**: 7 个
+- **最新版本**: `nightly` (2026-12-02)
+- **最近提交**: 2026-12-02
+- **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 18,758 · **Fork**: 702 · **开放 issue**: 1,067 · **贡献者**: 67
+- **Star**: 18,772 · **Fork**: 703 · **开放 issue**: 1,067 · **贡献者**: 67
 
 ## 累计统计
 
-- **发布数**: 201 · **已合并 PR**: 563 · **开放 PR**: 14 · **已关闭 issue**: 1006 · **开放 issue**: 61 · **提交数**: 3044
+- **发布数**: 202 · **已合并 PR**: 564 · **开放 PR**: 15 · **已关闭 issue**: 1009 · **开放 issue**: 58 · **提交数**: 3047
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 30 | 13 | 18 | 27 | 77 |
-| last60d | 2026-10-02 | 5 | 65 | 14 | 39 | 32 | 141 |
-| 90d | 2026-09-02 | 8 | 117 | 14 | 58 | 37 | 278 |
-| last180d | 2026-06-04 | 17 | 205 | 14 | 90 | 40 | 530 |
-| 360d | 2025-12-06 | 40 | 334 | 14 | 252 | 42 | 1161 |
-| last720d | 2024-12-11 | 85 | 512 | 14 | 776 | 57 | 1948 |
+| 30d | 2026-11-03 | 2 | 31 | 14 | 17 | 26 | 80 |
+| last60d | 2026-10-04 | 6 | 65 | 15 | 39 | 31 | 144 |
+| 90d | 2026-09-04 | 9 | 118 | 15 | 59 | 33 | 281 |
+| last180d | 2026-06-06 | 18 | 206 | 15 | 91 | 37 | 533 |
+| 360d | 2025-12-08 | 41 | 335 | 15 | 254 | 39 | 1164 |
+| last720d | 2024-12-13 | 85 | 511 | 15 | 774 | 54 | 1936 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [latest.json](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/latest.json) | 1.3 KiB | `other` |
-| [Seelen.UI_2.8.11.0_arm64.Msix](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11.0_arm64.Msix) | 40.9 MiB | `other` |
-| [Seelen.UI_2.8.11.0_x64.Msix](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11.0_x64.Msix) | 41.9 MiB | `other` |
-| [Seelen.UI_2.8.11_arm64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11_arm64-setup-fixed.exe) | 227.2 MiB | `other` |
-| [Seelen.UI_2.8.11_arm64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11_arm64-setup.exe) | 44.2 MiB | `other` |
-| [Seelen.UI_2.8.11_x64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11_x64-setup-fixed.exe) | 245.9 MiB | `other` |
-| [Seelen.UI_2.8.11_x64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.11/Seelen.UI_2.8.11_x64-setup.exe) | 46.5 MiB | `other` |
+| [latest.json](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/latest.json) | 1.3 KiB | `other` |
+| [Seelen.UI_2.8.12_arm64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_arm64-setup-fixed.exe) | 225.6 MiB | `other` |
+| [Seelen.UI_2.8.12_arm64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_arm64-setup.exe) | 42.7 MiB | `other` |
+| [Seelen.UI_2.8.12_x64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_x64-setup-fixed.exe) | 244.1 MiB | `other` |
+| [Seelen.UI_2.8.12_x64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_x64-setup.exe) | 44.9 MiB | `other` |
 
 ## 改进这些数据
 
@@ -75,4 +73,4 @@ Seelen-UI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:48:23Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:05:19Z._
