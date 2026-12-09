@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1300,
       "digest": "sha256:dd46e02957585331d53b4c260e9484be54f2218f9b983a03825bc8e3c71da96f",
-      "download_count": 35527,
+      "download_count": 41407,
       "created_at": "2026-12-02T00:45:52Z",
       "updated_at": "2026-12-02T00:45:53Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/latest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 39985908,
       "digest": "sha256:1995f4115637335de20c4bcb56f9693e1d5b58c4520b30e313a9da478c5f8a53",
-      "download_count": 305,
+      "download_count": 348,
       "created_at": "2026-12-03T00:25:20Z",
       "updated_at": "2026-12-03T00:25:22Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12.0_arm64.Msix"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 40927138,
       "digest": "sha256:a99f11c5981ef84bd14b4321063ad230017b8359966cb5052cc91524e3c9eb83",
-      "download_count": 4246,
+      "download_count": 4988,
       "created_at": "2026-12-03T00:25:28Z",
       "updated_at": "2026-12-03T00:25:29Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12.0_x64.Msix"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 236594000,
       "digest": "sha256:863d56ebb9962965472951f66a514c12d3766ecf9874a59b3a5d4cab074637ea",
-      "download_count": 378,
+      "download_count": 412,
       "created_at": "2026-12-02T00:45:25Z",
       "updated_at": "2026-12-02T00:45:34Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_arm64-setup-fixed.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 44787296,
       "digest": "sha256:c4607c9c1aabe7884734e2669e1ace03ea185d42838418c69642c8a436868933",
-      "download_count": 612,
+      "download_count": 649,
       "created_at": "2026-12-02T00:45:23Z",
       "updated_at": "2026-12-02T00:45:24Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_arm64-setup.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 255949376,
       "digest": "sha256:7d3173fb4f04dac0434adb57620e3acb3017a807a348b9083385528e3c29b045",
-      "download_count": 1017,
+      "download_count": 1167,
       "created_at": "2026-12-02T00:45:14Z",
       "updated_at": "2026-12-02T00:45:22Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_x64-setup-fixed.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 47069024,
       "digest": "sha256:aadb0c4b30121bc350b649418096003dc973a3c94d6ec34a2c2ff4d2e06a45c1",
-      "download_count": 10144,
+      "download_count": 11534,
       "created_at": "2026-12-02T00:45:12Z",
       "updated_at": "2026-12-02T00:45:14Z",
       "browser_download_url": "https://github.com/eythaann/Seelen-UI/releases/download/v2.8.12/Seelen.UI_2.8.12_x64-setup.exe"
