@@ -14,15 +14,15 @@ x install Seelen-UI
 
 ## Code insight
 
-Total: **168,631** lines of code across **2322** files in the top 5 languages.
+Total: **170,678** lines of code across **2332** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 75,567 | 13 | 487 | 1546 |
-| Rust | 51,913 | 1,628 | 7,720 | 424 |
-| TypeScript | 14,173 | 1,464 | 2,527 | 262 |
+| Yaml | 75,576 | 13 | 487 | 1546 |
+| Rust | 53,749 | 1,647 | 7,951 | 433 |
+| TypeScript | 14,307 | 1,472 | 2,541 | 263 |
 | Json | 8,525 | 0 | 11 | 12 |
-| Tsx | 7,266 | 76 | 892 | 78 |
+| Tsx | 7,281 | 76 | 892 | 78 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **168,631** lines of code across **2322** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-12-02)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 18,916 · **Forks**: 712 · **Open issues**: 1,075 · **Contributors**: 70
+- **Stars**: 18,935 · **Forks**: 714 · **Open issues**: 1,076 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 202 · **Merged PRs**: 583 · **Open PRs**: 19 · **Closed issues**: 1014 · **Open issues**: 61 · **Commits**: 3072
+- **Releases**: 202 · **Merged PRs**: 589 · **Open PRs**: 13 · **Closed issues**: 1017 · **Open issues**: 59 · **Commits**: 3080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 48 | 18 | 14 | 30 | 103 |
-| last60d | 2026-10-12 | 4 | 73 | 19 | 31 | 34 | 139 |
-| 90d | 2026-09-12 | 8 | 130 | 19 | 58 | 37 | 282 |
-| last180d | 2026-06-14 | 17 | 217 | 19 | 95 | 40 | 535 |
-| 360d | 2025-12-16 | 40 | 354 | 19 | 258 | 42 | 1165 |
-| last720d | 2024-12-21 | 83 | 519 | 19 | 766 | 57 | 1927 |
+| 30d | 2026-11-12 | 2 | 54 | 12 | 16 | 27 | 111 |
+| last60d | 2026-10-13 | 3 | 79 | 13 | 32 | 32 | 147 |
+| 90d | 2026-09-13 | 8 | 135 | 13 | 59 | 36 | 290 |
+| last180d | 2026-06-15 | 17 | 223 | 13 | 96 | 39 | 543 |
+| 360d | 2025-12-17 | 40 | 360 | 13 | 258 | 41 | 1173 |
+| last720d | 2024-12-22 | 83 | 522 | 13 | 767 | 56 | 1931 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for Seelen-UI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:54:40Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:25:19Z._
