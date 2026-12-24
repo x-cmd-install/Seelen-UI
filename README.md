@@ -14,15 +14,15 @@ x install Seelen-UI
 
 ## Code insight
 
-Total: **171,177** lines of code across **2337** files in the top 5 languages.
+Total: **172,326** lines of code across **2350** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 75,590 | 13 | 487 | 1550 |
-| Rust | 54,109 | 1,679 | 7,998 | 434 |
-| TypeScript | 14,321 | 1,477 | 2,543 | 263 |
-| Json | 8,525 | 0 | 11 | 12 |
-| Tsx | 7,296 | 81 | 896 | 78 |
+| Yaml | 75,633 | 19 | 493 | 1557 |
+| Rust | 54,700 | 1,703 | 8,097 | 439 |
+| TypeScript | 14,346 | 1,492 | 2,550 | 263 |
+| Json | 8,514 | 0 | 11 | 12 |
+| Tsx | 7,370 | 86 | 903 | 79 |
 
 ## Source
 
@@ -31,40 +31,40 @@ Total: **171,177** lines of code across **2337** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `nightly` (2026-12-14)
-- **Last commit**: 2026-12-17
+- **Latest**: `v2.9.0` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 19,131 · **Forks**: 726 · **Open issues**: 1,078 · **Contributors**: 70
+- **Stars**: 19,151 · **Forks**: 731 · **Open issues**: 1,080 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 594 · **Open PRs**: 16 · **Closed issues**: 1011 · **Open issues**: 67 · **Commits**: 3094
+- **Releases**: 204 · **Merged PRs**: 597 · **Open PRs**: 21 · **Closed issues**: 1011 · **Open issues**: 69 · **Commits**: 3103
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 41 | 14 | 6 | 25 | 58 |
-| last60d | 2026-10-24 | 3 | 67 | 15 | 26 | 39 | 133 |
-| 90d | 2026-09-24 | 7 | 111 | 16 | 49 | 44 | 249 |
-| last180d | 2026-06-26 | 15 | 218 | 16 | 95 | 47 | 512 |
-| 360d | 2025-12-28 | 40 | 365 | 16 | 250 | 49 | 1163 |
-| last720d | 2025-01-02 | 84 | 513 | 16 | 758 | 64 | 1919 |
+| 30d | 2026-11-24 | 3 | 44 | 19 | 6 | 27 | 67 |
+| last60d | 2026-10-25 | 4 | 70 | 20 | 26 | 41 | 142 |
+| 90d | 2026-09-25 | 8 | 114 | 21 | 49 | 45 | 258 |
+| last180d | 2026-06-27 | 16 | 221 | 21 | 95 | 49 | 521 |
+| 360d | 2025-12-29 | 41 | 368 | 21 | 249 | 51 | 1172 |
+| last720d | 2025-01-03 | 85 | 514 | 21 | 755 | 66 | 1928 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [latest.json](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/latest.json) | 1.3 KiB | `other` |
-| [Seelen.UI_2.8.13.0_arm64.Msix](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13.0_arm64.Msix) | 38.3 MiB | `other` |
-| [Seelen.UI_2.8.13.0_x64.Msix](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13.0_x64.Msix) | 39.2 MiB | `other` |
-| [Seelen.UI_2.8.13_arm64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13_arm64-setup-fixed.exe) | 225.9 MiB | `other` |
-| [Seelen.UI_2.8.13_arm64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13_arm64-setup.exe) | 42.9 MiB | `other` |
-| [Seelen.UI_2.8.13_x64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13_x64-setup-fixed.exe) | 244.3 MiB | `other` |
-| [Seelen.UI_2.8.13_x64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.8.13/Seelen.UI_2.8.13_x64-setup.exe) | 45.1 MiB | `other` |
+| [latest.json](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/latest.json) | 1.3 KiB | `other` |
+| [Seelen.UI_2.9.0.0_arm64.Msix](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0.0_arm64.Msix) | 38.5 MiB | `other` |
+| [Seelen.UI_2.9.0.0_x64.Msix](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0.0_x64.Msix) | 39.4 MiB | `other` |
+| [Seelen.UI_2.9.0_arm64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0_arm64-setup-fixed.exe) | 226.1 MiB | `other` |
+| [Seelen.UI_2.9.0_arm64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0_arm64-setup.exe) | 43.2 MiB | `other` |
+| [Seelen.UI_2.9.0_x64-setup-fixed.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0_x64-setup-fixed.exe) | 244.7 MiB | `other` |
+| [Seelen.UI_2.9.0_x64-setup.exe](https://github.com/eythaann/Seelen-UI/releases/download/v2.9.0/Seelen.UI_2.9.0_x64-setup.exe) | 45.4 MiB | `other` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for Seelen-UI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:36:16Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:40:48Z._
