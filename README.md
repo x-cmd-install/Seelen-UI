@@ -32,27 +32,27 @@ Total: **172,326** lines of code across **2350** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.9.0` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 19,338 · **Forks**: 746 · **Open issues**: 1,094 · **Contributors**: 70
+- **Stars**: 19,390 · **Forks**: 747 · **Open issues**: 1,095 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 597 · **Open PRs**: 32 · **Closed issues**: 1013 · **Open issues**: 81 · **Commits**: 3103
+- **Releases**: 204 · **Merged PRs**: 598 · **Open PRs**: 32 · **Closed issues**: 1014 · **Open issues**: 81 · **Commits**: 3104
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 30 | 30 | 2 | 33 | 56 |
-| last60d | 2026-10-31 | 4 | 64 | 31 | 26 | 52 | 141 |
-| 90d | 2026-10-01 | 8 | 100 | 32 | 49 | 56 | 211 |
-| last180d | 2026-07-03 | 15 | 218 | 32 | 91 | 61 | 503 |
-| 360d | 2026-01-04 | 41 | 368 | 32 | 244 | 63 | 1168 |
-| last720d | 2025-01-09 | 83 | 510 | 32 | 746 | 78 | 1904 |
+| 30d | 2026-12-01 | 3 | 28 | 30 | 1 | 32 | 57 |
+| last60d | 2026-11-01 | 4 | 65 | 31 | 26 | 52 | 142 |
+| 90d | 2026-10-02 | 8 | 100 | 32 | 48 | 56 | 212 |
+| last180d | 2026-07-04 | 15 | 219 | 32 | 91 | 61 | 504 |
+| 360d | 2026-01-05 | 41 | 369 | 32 | 242 | 63 | 1169 |
+| last720d | 2025-01-10 | 83 | 511 | 32 | 744 | 78 | 1905 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for Seelen-UI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:10:49Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:14:16Z._
