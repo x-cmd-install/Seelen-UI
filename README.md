@@ -37,22 +37,22 @@ Total: **172,326** lines of code across **2350** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,409 · **Forks**: 750 · **Open issues**: 1,098 · **Contributors**: 70
+- **Stars**: 19,447 · **Forks**: 752 · **Open issues**: 1,099 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 204 · **Merged PRs**: 598 · **Open PRs**: 33 · **Closed issues**: 1014 · **Open issues**: 84 · **Commits**: 3104
+- **Releases**: 204 · **Merged PRs**: 598 · **Open PRs**: 40 · **Closed issues**: 1014 · **Open issues**: 85 · **Commits**: 3104
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 27 | 31 | 1 | 35 | 57 |
-| last60d | 2026-11-02 | 4 | 65 | 32 | 25 | 55 | 142 |
-| 90d | 2026-10-03 | 8 | 100 | 33 | 47 | 59 | 212 |
-| last180d | 2026-07-05 | 15 | 219 | 33 | 88 | 64 | 504 |
-| 360d | 2026-01-06 | 41 | 369 | 33 | 241 | 66 | 1169 |
-| last720d | 2025-01-11 | 83 | 511 | 33 | 738 | 81 | 1903 |
+| 30d | 2026-12-03 | 2 | 21 | 38 | 1 | 36 | 57 |
+| last60d | 2026-11-03 | 4 | 65 | 39 | 25 | 55 | 142 |
+| 90d | 2026-10-04 | 8 | 99 | 40 | 47 | 60 | 212 |
+| last180d | 2026-07-06 | 15 | 219 | 40 | 87 | 65 | 504 |
+| 360d | 2026-01-07 | 41 | 369 | 40 | 240 | 67 | 1169 |
+| last720d | 2025-01-12 | 83 | 511 | 40 | 737 | 82 | 1903 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for Seelen-UI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:38:34Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:14:04Z._
